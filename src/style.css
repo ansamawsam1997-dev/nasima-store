@@ -1,0 +1,62 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+html {
+  direction: rtl;
+}
+
+body {
+  font-family: "Cairo", sans-serif;
+  background-color: #F9F5F2;
+  color: #30272A;
+}
+
+h1, h2, h3, h4, h5, h6 {
+  font-family: "Cairo", sans-serif;
+  font-weight: 700;
+  color: #754B50;
+}
+
+@layer components {
+  .btn-primary {
+    background-color: #B85C78;
+    color: #fff;
+    padding: 0.75rem 1.5rem;
+    border-radius: 0.75rem;
+    font-weight: 600;
+    transition: all 0.2s;
+    display: inline-block;
+    text-align: center;
+  }
+  .btn-primary:hover {
+    background-color: #754B50;
+  }
+  .card {
+    background-color: #fff;
+    border-radius: 1rem;
+    box-shadow: 0 4px 20px rgba(117, 75, 80, 0.10);
+    padding: 1.25rem;
+    transition: all 0.2s;
+  }
+  .input-field {
+    width: 100%;
+    padding: 0.75rem 1rem;
+    border-radius: 0.75rem;
+    border: 1px solid rgba(217, 184, 167, 0.5);
+    background-color: #fff;
+    outline: none;
+  }
+  .input-field:focus {
+    border-color: #B85C78;
+    box-shadow: 0 0 0 3px rgba(184, 92, 120, 0.15);
+  }
+  .badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.75rem;
+    border-radius: 9999px;
+    font-size: 0.75rem;
+    font-weight: 600;
+  }
+}
