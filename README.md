@@ -1,5 +1,131 @@
-# Vue 3 + Vite
+# 🌸 نسمة - متجر الورود الإلكتروني
 
-This template should help get you started developing with Vue 3 in Vite. The template uses Vue 3 `<script setup>` SFCs, check out the [script setup docs](https://v3.vuejs.org/api/sfc-script-setup.html#sfc-script-setup) to learn more.
+<div align="center">
 
-Learn more about IDE Support for Vue in the [Vue Docs Scaling up Guide](https://vuejs.org/guide/scaling-up/tooling.html#ide-support).
+**متجر إلكتروني متخصص في بيع الورد الطبيعي والصناعي والباقات وبوكسات الهدايا**
+
+</div>
+
+---
+
+## 📖 عن المشروع
+
+**نسمة** متجر إلكتروني كامل (Single Store) مبني من الصفر باستخدام **Vue.js + Express**. يهدف إلى تسهيل بيع الورد والباقات عبر الإنترنت بتجربة عربية بسيطة ومتجاوبة.
+
+### ✨ الميزات الرئيسية
+
+- 🛍️ **تصفح المنتجات** مع بحث وتصفية وترتيب
+- 🛒 **سلة تسوق** ذكية محفوظة تلقائياً
+- 👤 **الشراء كزائر** بدون حاجة لإنشاء حساب
+- 📦 **تتبع الطلب** برقم الطلب + رقم الهاتف
+- 🏪 **لوحة صاحب المتجر** لإدارة المنتجات والطلبات
+- ⚙️ **لوحة المشرف** لإدارة شاملة
+- 🌐 **دعم كامل للعربية** (RTL)
+- 📱 **تصميم متجاوب** (جوال + تابلت + كمبيوتر)
+
+---
+
+## 🛠️ التقنيات المستخدمة
+
+### Frontend
+| التقنية | الاستخدام |
+|---------|----------|
+| **Vue.js 3** | إطار العمل الرئيسي (Composition API) |
+| **Vue Router 4** | إدارة التنقل بين الصفحات |
+| **Pinia** | إدارة الحالة (State Management) |
+| **Tailwind CSS 3** | التنسيق والتصميم |
+| **Vite 8** | أداة البناء والتطوير |
+| **Axios** | طبقة الاتصال بالـ API |
+
+### Backend
+| التقنية | الاستخدام |
+|---------|----------|
+| **Node.js** | بيئة التشغيل |
+| **Express 4** | إطار الـ API |
+| **JWT** | المصادقة والصلاحيات |
+| **bcryptjs** | تشفير كلمات المرور |
+| **JSON Database** | تخزين البيانات (للتطوير) |
+| **CORS** | إدارة الصلاحيات |
+
+---
+
+## 🚀 التشغيل السريع
+
+### 1. استنساخ المشروع
+
+```bash
+git clone https://github.com/ansamawsam1997-dev/nasima-store.git
+cd nasima-store
+cd backend && npm run seed && cd ..
+npm start
+
+---
+
+## 📁 هيكل المشروع
+
+---
+
+## 🎯 الصفحات (18 صفحة)
+
+### 🛍️ للزائر (10)
+الرئيسية • المنتجات • تفاصيل المنتج • السلة • إتمام الطلب • تأكيد الطلب • تتبع الطلب • العروض • من نحن • اتصل بنا
+
+### 🏪 لصاحب المتجر (5)
+تسجيل الدخول • لوحة التحكم • إدارة المنتجات • إدارة الطلبات • الإعدادات
+
+### ⚙️ للمشرف (6)
+تسجيل الدخول • لوحة التحكم • مراجعة المنتجات • جميع الطلبات • إدارة المدن • الإعدادات
+
+---
+
+## 🔌 API Endpoints
+
+| Method | Endpoint | الوصف |
+|--------|----------|-------|
+| GET | `/api/products` | المنتجات (مع فلترة) |
+| GET | `/api/products/:id` | تفاصيل منتج |
+| GET | `/api/categories` | التصنيفات |
+| GET | `/api/cities` | المدن |
+| POST | `/api/orders` | إنشاء طلب |
+| GET | `/api/orders/track` | تتبع طلب |
+| POST | `/api/auth/login` | تسجيل الدخول (JWT) |
+| GET | `/api/admin/orders` | جميع الطلبات (مصادقة) |
+| PATCH | `/api/admin/orders/:id/status` | تحديث الحالة |
+| POST | `/api/admin/products` | إضافة منتج |
+| PATCH | `/api/admin/products/:id` | تعديل منتج |
+| DELETE | `/api/admin/products/:id` | حذف منتج |
+
+---
+
+## 🎨 نظام التصميم
+
+| اللون | الكود | الاستخدام |
+|-------|-------|-----------|
+| Soft Pink | `#F8E8EC` | خلفيات |
+| Rose Pink | `#B85C78` | الأزرار |
+| Deep Rose | `#754B50` | العناوين |
+| Warm Ivory | `#F9F5F2` | الخلفية الرئيسية |
+| Dusty Beige | `#D9B8A7` | تفاصيل |
+
+**الخطوط:** Cairo (عربي) + Poppins (لاتيني)
+
+---
+
+## 👤 المطور
+
+**Ansam Owsam** — [@ansamawsam1997-dev](https://github.com/ansamawsam1997-dev)
+
+---
+
+## 📄 الترخيص
+
+مفتوح المصدر — متاح للاستخدام التعليمي.
+
+---
+
+<div align="center">
+
+**🌸 نسمة — حيث يتكلم الورد بلغة الجمال 🌸**
+
+</div>
+
